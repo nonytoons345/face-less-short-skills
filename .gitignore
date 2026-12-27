@@ -1,0 +1,15 @@
+# Installed dependencies and build caches
+**/node_modules/
+**/.cache/
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+
+# Generated renders and review output
+**/renders/
+**/review/
+
+# Operating system files
+.DS_Store
+Thumbs.db
