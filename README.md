@@ -18,7 +18,7 @@ Clone this repository, then copy the version you want into a skill directory rec
 ### Windows PowerShell — v2
 
 ```powershell
-git clone https://github.com/nonytoons345/faceless-shorts-skills.git
+git clone https://github.com/nonytoons345/face-less-short-skills.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
 Copy-Item -Recurse .\faceless-shorts-skills\faceless-shorts-v2 "$HOME\.claude\skills\faceless-shorts"
 node "$HOME\.claude\skills\faceless-shorts\scripts\setup.mjs"
@@ -28,7 +28,7 @@ node "$HOME\.claude\skills\faceless-shorts\scripts\selftest.mjs"
 ### macOS / Linux — v2
 
 ```bash
-git clone https://github.com/nonytoons345/faceless-shorts-skills.git
+git clone https://github.com/nonytoons345/face-less-short-skills.git
 mkdir -p ~/.claude/skills
 cp -R faceless-shorts-skills/faceless-shorts-v2 ~/.claude/skills/faceless-shorts
 node ~/.claude/skills/faceless-shorts/scripts/setup.mjs
@@ -55,4 +55,4 @@ Setup installs the local runtime dependencies and downloads the Kokoro voice and
 
 ## License and third-party components
 
-This repository is public and free to download and install. There is currently no top-level license granting broader redistribution or reuse rights for the repository contents. Third-party assets, libraries, fonts, and downloaded models remain subject to their own licenses and terms; consult the notices included with each component.
+This repository is released under the MIT License; see [LICENSE](./LICENSE). Third-party assets, libraries, fonts, and downloaded models may have separate licenses and terms; consult the notices included with each component.
